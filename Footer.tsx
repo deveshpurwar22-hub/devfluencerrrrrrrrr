@@ -33,20 +33,20 @@ export function Footer() {
             </a>
 
             <p className="text-muted-foreground text-sm">
-               Founderstack
+               AI POWERED CONTENT AGENCY
             </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 text-sm text-muted-foreground">
 
             <a
-              href="https://wa.me/8957761671"
+              href="https://wa.me/9451988633"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center hover:text-white transition-colors"
             >
               <WhatsAppIcon />
-              +91 8957761671
+              +91 9451988633
             </a>
 
             <span className="hidden sm:block text-white/20">|</span>
